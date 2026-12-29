@@ -1,0 +1,6 @@
+# Machine-specific build environment for the `opencv` crate bindings generator.
+[env]
+OPENCV_LINK_LIBS = { value = "opencv_world4120", force = true }
+LIBCLANG_PATH = { value = "C:\\Program Files\\LLVM\\bin\\libclang.dll", force = true }
+CLANG_PATH = "C:\\Program Files\\LLVM\\bin\\clang.exe"
+VCToolsInstallDir = "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\"
